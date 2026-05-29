@@ -1,36 +1,35 @@
 {
-    "editor.fontSize": 15,
-    "editor.tabSize": 4,
-    "editor.insertSpaces": true,
-    "editor.wordWrap": "on",
-    "editor.formatOnSave": true,
-    "editor.minimap.enabled": false,
-    
-    "files.autoSave": "afterDelay",
-    "files.autoSaveDelay": 1000,
-    
-    // Python 設定
-    "python.defaultInterpreterPath": "python",
-    "python.linting.enabled": true,
-    "python.formatting.provider": "black",
-    "python.testing.pytestEnabled": true,
-    
-    // C++ 設定
-    "C_Cpp.default.compilerPath": "g++",
-    "C_Cpp.default.cppStandard": "c++17",
-    
+    "editor.fontSize": 15,                    // 編輯器字體大小（15px 比較舒服）
+    "editor.tabSize": 4,                      // Tab 鍵縮排使用 4 個空格
+    "editor.insertSpaces": true,              // 使用空格代替 Tab 鍵（Python 推薦）
+    "editor.wordWrap": "on",                  // 文字太長時自動換行
+    "editor.formatOnSave": true,              // 存檔時自動格式化程式碼（很重要！）
+    "editor.minimap.enabled": false,          // 關閉右側小地圖（畫面更乾淨）
+
+    "files.autoSave": "afterDelay",           // 自動儲存功能
+    "files.autoSaveDelay": 1000,              // 停止打字 1 秒後自動存檔
+
+    // Python 相關設定
+    "python.defaultInterpreterPath": "python",   // 指定 Python 直譯器位置
+    "python.linting.enabled": true,               // 開啟程式碼錯誤檢查
+    "python.formatting.provider": "black",        // 使用 Black 格式化工具（Python 常用）
+    "python.testing.pytestEnabled": true,         // 支援 pytest 測試
+
+    // C++ 相關設定
+    "C_Cpp.default.compilerPath": "g++",         // 指定 C++ 編譯器
+    "C_Cpp.default.cppStandard": "c++17",        // 使用 C++17 標準
+
     // 終端機設定
-    "terminal.integrated.defaultProfile.windows": "Command Prompt",
-    
-    // 常用擴充套件建議
-    "extensions.ignoreRecommendations": false,
-    
-    // 介面優化
-    "workbench.colorTheme": "Default Dark+",
-    "workbench.iconTheme": "vscode-icons",
-    
-    // 提升效率
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    "window.zoomLevel": 0
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",  // 預設使用 CMD
+
+    // 介面與效率設定
+    "workbench.colorTheme": "Default Dark+",      // 使用深色主題
+    "workbench.iconTheme": "vscode-icons",        // 使用美觀的圖示主題
+
+    "explorer.confirmDelete": false,              // 刪除檔案時不要跳確認視窗
+    "explorer.confirmDragAndDrop": false,         // 拖拉檔案時不要跳確認
+    "window.zoomLevel": 0,                        // 視窗縮放等級（0 = 預設大小）
+
+    "git.enableSmartCommit": true,                // Git 更聰明地自動 commit
+    "git.autofetch": true                         // 自動抓取遠端更新
 }
