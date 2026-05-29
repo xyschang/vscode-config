@@ -1,0 +1,36 @@
+{
+    "editor.fontSize": 15,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true,
+    "editor.minimap.enabled": false,
+    
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    
+    // Python 設定
+    "python.defaultInterpreterPath": "python",
+    "python.linting.enabled": true,
+    "python.formatting.provider": "black",
+    "python.testing.pytestEnabled": true,
+    
+    // C++ 設定
+    "C_Cpp.default.compilerPath": "g++",
+    "C_Cpp.default.cppStandard": "c++17",
+    
+    // 終端機設定
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    
+    // 常用擴充套件建議
+    "extensions.ignoreRecommendations": false,
+    
+    // 介面優化
+    "workbench.colorTheme": "Default Dark+",
+    "workbench.iconTheme": "vscode-icons",
+    
+    // 提升效率
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "window.zoomLevel": 0
+}
